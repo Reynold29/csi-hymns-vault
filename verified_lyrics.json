@@ -29,6 +29,11 @@
       "verifiedAt": "2026-11-20",
       "ticket": "CHB-330",
       "by": "maintainer"
+    },
+    "362": {
+      "verifiedAt": "2026-12-02",
+      "ticket": "CHB-479",
+      "by": "maintainer"
     }
   }
 }
